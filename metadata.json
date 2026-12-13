@@ -1,0 +1,6 @@
+{
+  "name": "SchemeSense AI",
+  "description": "AI-Powered Government Exam Finder, Scholarship Discovery & Personalized Learning Platform for Indian Students",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
